@@ -30,6 +30,10 @@ sinif_sayilari = df["Label"].value_counts()
 toplam_satir = len(df)
 
 # Akademik makale standardında temiz bir grafik tuvali oluşturuyoruz
+plt.rcParams["font.family"] = "serif"
+plt.rcParams["font.serif"] = ["Times New Roman"]
+plt.rcParams["mathtext.fontset"] = "stix"
+
 plt.figure(figsize=(7, 5))
 
 # Çubuk grafiğini çiziyoruz (DDoS için koyu kırmızı, BENIGN için koyu mavi tonları)

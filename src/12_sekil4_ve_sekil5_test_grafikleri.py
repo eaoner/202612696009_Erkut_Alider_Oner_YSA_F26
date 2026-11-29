@@ -75,6 +75,10 @@ for model_adi, cm in matrisler.items():
     print(f"- {model_adi:22s} -> TN: {tn:5d} | FP (Yanlış Alarm): {fp:3d} | FN (Kaçan Saldırı): {fn:3d} | TP: {tp:5d}")
 
 # --- ŞEKİL 4: KARMAŞIKLIK MATRİSLERİ (600 DPI) ---
+plt.rcParams["font.family"] = "serif"
+plt.rcParams["font.serif"] = ["Times New Roman"]
+plt.rcParams["mathtext.fontset"] = "stix"
+
 fig, axes = plt.subplots(2, 3, figsize=(13, 8))
 axes_duz = axes.flatten()
 sinif_etiketleri = ["BENIGN (0)", "DDoS (1)"]

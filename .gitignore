@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 data/
 models/
+reports/
+src/13_raporlari_docx_yap.py

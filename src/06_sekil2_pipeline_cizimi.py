@@ -3,6 +3,10 @@ import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch
 
 # 600 DPI akademik baskıya uygun genişlikte temiz bir çizim tuvali oluşturuyoruz
+plt.rcParams["font.family"] = "serif"
+plt.rcParams["font.serif"] = ["Times New Roman"]
+plt.rcParams["mathtext.fontset"] = "stix"
+
 fig, ax = plt.subplots(figsize=(11, 6.6))
 ax.set_xlim(0, 11)
 ax.set_ylim(0, 6.6)

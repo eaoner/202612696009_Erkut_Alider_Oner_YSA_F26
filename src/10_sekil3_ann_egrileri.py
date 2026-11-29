@@ -31,6 +31,10 @@ ann_modelleri = {
 }
 
 # Yan yana iki grafikten oluşan geniş bir akademik çizim alanı oluşturuyoruz
+plt.rcParams["font.family"] = "serif"
+plt.rcParams["font.serif"] = ["Times New Roman"]
+plt.rcParams["mathtext.fontset"] = "stix"
+
 fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12, 4.8))
 renkler = ["#2B6CB0", "#2F855A", "#C53030"]
 
