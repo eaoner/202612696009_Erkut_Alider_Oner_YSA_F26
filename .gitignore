@@ -1,9 +1,4 @@
-# Python sanal ortam klasörünü (binlerce hazır kütüphane dosyasını) GitHub'a yükleme
-venv/
-
-# Büyük boyutlu ham CSV veri setini GitHub'a yükleme (erişim linki raporlarda verilecek)
-data/*.csv
-
-# Python'un arka planda otomatik ürettiği geçici önbellek dosyalarını yoksay
+﻿venv/
 __pycache__/
 *.pyc
+data/
