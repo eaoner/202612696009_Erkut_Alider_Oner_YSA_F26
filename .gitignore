@@ -1,5 +1,6 @@
 ﻿venv/
 __pycache__/
 *.pyc
-data/
+data/splits/
+data/locked_test/
 models/
